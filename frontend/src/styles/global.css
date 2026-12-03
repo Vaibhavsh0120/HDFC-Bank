@@ -83,7 +83,8 @@ a { text-decoration: none; color: inherit; }
 .account-preview picture, .account-preview img { display: block; width: 100%; height: 100%; }
 .account-preview img { object-fit: cover; object-position: top; }
 @media (max-width: 900px) {
-  .account-preview { width: min(235px, 80%); aspect-ratio: 390 / 844; border: 7px solid #172844; border-radius: 31px; }
+  .account-preview { width: min(235px, 80%); aspect-ratio: 879 / 1789; border: 7px solid #172844; border-radius: 31px; }
+  .account-preview img { object-fit: contain; }
 }
 @media (max-width: 600px) {
   .modal { width: 100%; max-width: none; height: 100dvh; max-height: none; border-radius: 0; padding-top: env(safe-area-inset-top, 0px); }

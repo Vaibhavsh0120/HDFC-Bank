@@ -187,7 +187,7 @@ export function Landing() {
           <div className="account-preview">
             <picture>
               <source media="(min-width: 901px)" srcSet="/account-desktop.png" width="1440" height="960" />
-              <img src="/account-mobile.png" width="390" height="844" loading="lazy" alt="Account overview showing savings balance, quick actions and recent transactions" />
+              <img src="/account-mobile.png" width="300" height="844" loading="lazy" alt="Account overview showing savings balance, quick actions and recent transactions" />
             </picture>
           </div>
         </div>
