@@ -5,7 +5,7 @@ WORKDIR /build
 COPY requirements.txt .
 RUN pip wheel --wheel-dir /wheels -r requirements.txt
 
-FROM python:3.12-alpine3.24
+FROM python:3.12-alpine3.24 AS runtime
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 RUN apk upgrade --no-cache && apk add --no-cache mariadb-connector-c ca-certificates && adduser -D bank
 COPY --from=build /wheels /wheels

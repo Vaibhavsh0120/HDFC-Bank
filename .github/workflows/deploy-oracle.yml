@@ -42,6 +42,8 @@ jobs:
         with:
           context: ${{ matrix.context }}
           push: true
+          # Refresh OS packages for each scanned image, keeping build dependencies cached.
+          no-cache-filters: runtime
           platforms: linux/amd64
           tags: |
             ghcr.io/vaibhavsh0120/hdfc-bank:${{ matrix.component }}-main
